@@ -1,0 +1,304 @@
+{
+  "general": {
+    "profilePhoto": "/content/media/profilePhoto.jpg",
+    "username": "michalsmagala",
+    "displayName": "Michal Smagala",
+    "profession": "Architect, designer",
+    "location": "Rotterdam",
+    "pronouns": "He/him",
+    "byline": "Architect, designer in Rotterdam, He/him",
+    "website": null,
+    "websiteURL": null,
+    "about": "interested in both the theoretical and technical side of architecture, furniture design, and art\n\nlikes maps, drawing, cycling and walking uphill \n\nworks as an assistant architect for wendover studio in rotterdam, the netherlands",
+    "status": {
+      "text": null,
+      "emoji": null,
+      "timestamp": null
+    },
+    "sectionOrder": null
+  },
+  "projects": [
+    {
+      "id": "bvzYFthR6WdnJp1nlqYh",
+      "year": "2022",
+      "heading": "hinterand in transition - design",
+      "url": null,
+      "collaborators": [],
+      "description": "Hinterland in transition is a master thesis project from 2022, completed in Borders & Territories graduation studio at TU Delft.\n\nThe design part sums up all the findings and presents a position. It presents the regional and architectural intervention proposals, based on the theoretical and analytical findings. The first intervention is a large-scale master plan, which attempts to identify a point of ignition to change the direction of the ongoing continuum in the region. The approach does not aim to holistically address every encountered problem, but rather focuses on the bare minimum required to prevent the region from becoming a sacrifice zone. The three architectural interventions are grounded in the context of time and place, and each of them is tied to different aspects found in the theory and analysis parts.",
+      "attachments": [],
+      "type": "project",
+      "title": "hinterand in transition - design",
+      "company": null
+    },
+    {
+      "id": "08oiKN39VkGwRW4PbqGh",
+      "year": "2022",
+      "heading": "hinterland in transition - analysis",
+      "url": null,
+      "collaborators": [],
+      "description": "Hinterland in transition is a master thesis project from 2022, completed in Borders & Territories graduation studio at TU Delft.\n\nThe analysis part looks into the logistics of the lignite extraction, it's implications and consequences.",
+      "attachments": [],
+      "type": "project",
+      "title": "hinterland in transition - analysis",
+      "company": null
+    },
+    {
+      "id": "dvHeRInlIYmytVXZsDxD",
+      "year": "2022",
+      "heading": "hinterland in transition - theory",
+      "url": null,
+      "collaborators": [],
+      "description": "Hinterland in transition is a master thesis project from 2022, completed in Borders & Territories graduation studio at TU Delft.\n\nThe theory part talks about the relation between a \"city\" and a \"non-city\", and how the latter ones become exploited to the point of exhaustion due to capitalism and globalisation.",
+      "attachments": [],
+      "type": "project",
+      "title": "hinterland in transition - theory",
+      "company": null
+    },
+    {
+      "id": "FAFEcaVvscmZyPH3RysA",
+      "year": "2022",
+      "heading": "hinterland in transition - intro",
+      "url": null,
+      "collaborators": [],
+      "description": "Hinterland in transition is a master thesis project from 2022, completed in Borders & Territories graduation studio at TU Delft. My tutors/supervisors were Nishat Awan and Oscar Rommens. \n\n\nThe project looks at the biggest coal mine in Greece and analyses it from various perspectives. \n\nDuring my research, I've tried to understand the whole process of coal mining, the geological knowledge behind it, as well as the logistics, the consequences, the socio-economic image of the region what role mining plays in it, and many others. \n\nHere, I divided it into parts to make it a bit more digestible.",
+      "attachments": [],
+      "type": "project",
+      "title": "hinterland in transition - intro",
+      "company": null
+    },
+    {
+      "id": "8xqmIwfmqRvixINubYRe",
+      "year": "2021",
+      "heading": "linking key points",
+      "url": null,
+      "collaborators": [],
+      "description": "a brief exploration of the relationship between ground and figure, focusing on three historic observation towers in Italy",
+      "attachments": [],
+      "type": "project",
+      "title": "linking key points",
+      "company": ""
+    },
+    {
+      "id": "xYEb2Dehn7bEebXRtDWf",
+      "year": "2021",
+      "heading": "Using Rhino 3d + Grasshopper to generate a version of the Parc de la Villette",
+      "url": null,
+      "collaborators": [],
+      "description": "generating master plans with Grasshopper",
+      "attachments": [],
+      "type": "project",
+      "title": "Using Rhino 3d + Grasshopper to generate a version of the Parc de la Villette",
+      "company": null
+    }
+  ],
+  "sideProjects": [],
+  "exhibitions": [],
+  "talks": [],
+  "writing": [],
+  "awards": [],
+  "features": [],
+  "workExperience": [
+    {
+      "id": "944gcjJTCYeYxArLEMGF",
+      "year": "2022 — Now",
+      "heading": "assistant architect at wendover studio",
+      "url": "http://wendoverstudio.com",
+      "collaborators": [],
+      "description": "currently working on a project of renovating a grade II listed hotel building into residential apartments in the centre of london",
+      "attachments": [],
+      "type": "workExperience",
+      "title": "assistant architect",
+      "company": "wendover studio",
+      "location": "rotterdam/london"
+    },
+    {
+      "id": "z17VOapT8wMpMB0gNewJ",
+      "year": "2019 — 2020",
+      "heading": "assistant architect at medusa group",
+      "url": "http://medusagroup.pl",
+      "collaborators": [],
+      "description": "mostly involved in a multi-branch concept of a high-rise office + hotel buildings",
+      "attachments": [],
+      "type": "workExperience",
+      "title": "assistant architect",
+      "company": "medusa group",
+      "location": "warsaw"
+    }
+  ],
+  "volunteering": [],
+  "education": [
+    {
+      "id": "yYNUXBowDGoAajyWY1xY",
+      "year": "2020 — 2022",
+      "heading": "Master of Science at TU Delft",
+      "url": "http://Tudelft.nl",
+      "collaborators": [],
+      "description": "graduated cum laude in architecture from the borders & teritorries studio",
+      "attachments": [],
+      "type": "education",
+      "degree": "Master of Science",
+      "school": "TU Delft",
+      "location": "Delft"
+    }
+  ],
+  "certifications": [],
+  "contact": [
+    {
+      "id": "YUr1GCkzmDQtAZBqaCIJ",
+      "platform": "Instagram",
+      "handle": "michal_smagala",
+      "url": "https://instagram.com/michal_smagala"
+    },
+    {
+      "id": "g8196KWtuu1T3xItq83c",
+      "platform": "Email",
+      "handle": "smagala.michal@gmail.com",
+      "url": "mailto:smagala.michal@gmail.com"
+    }
+  ],
+  "allCollections": [
+    {
+      "name": "Projects",
+      "items": [
+        {
+          "id": "bvzYFthR6WdnJp1nlqYh",
+          "year": "2022",
+          "heading": "hinterand in transition - design",
+          "url": null,
+          "collaborators": [],
+          "description": "Hinterland in transition is a master thesis project from 2022, completed in Borders & Territories graduation studio at TU Delft.\n\nThe design part sums up all the findings and presents a position. It presents the regional and architectural intervention proposals, based on the theoretical and analytical findings. The first intervention is a large-scale master plan, which attempts to identify a point of ignition to change the direction of the ongoing continuum in the region. The approach does not aim to holistically address every encountered problem, but rather focuses on the bare minimum required to prevent the region from becoming a sacrifice zone. The three architectural interventions are grounded in the context of time and place, and each of them is tied to different aspects found in the theory and analysis parts.",
+          "attachments": [],
+          "type": "project",
+          "title": "hinterand in transition - design",
+          "company": null
+        },
+        {
+          "id": "08oiKN39VkGwRW4PbqGh",
+          "year": "2022",
+          "heading": "hinterland in transition - analysis",
+          "url": null,
+          "collaborators": [],
+          "description": "Hinterland in transition is a master thesis project from 2022, completed in Borders & Territories graduation studio at TU Delft.\n\nThe analysis part looks into the logistics of the lignite extraction, it's implications and consequences.",
+          "attachments": [],
+          "type": "project",
+          "title": "hinterland in transition - analysis",
+          "company": null
+        },
+        {
+          "id": "dvHeRInlIYmytVXZsDxD",
+          "year": "2022",
+          "heading": "hinterland in transition - theory",
+          "url": null,
+          "collaborators": [],
+          "description": "Hinterland in transition is a master thesis project from 2022, completed in Borders & Territories graduation studio at TU Delft.\n\nThe theory part talks about the relation between a \"city\" and a \"non-city\", and how the latter ones become exploited to the point of exhaustion due to capitalism and globalisation.",
+          "attachments": [],
+          "type": "project",
+          "title": "hinterland in transition - theory",
+          "company": null
+        },
+        {
+          "id": "FAFEcaVvscmZyPH3RysA",
+          "year": "2022",
+          "heading": "hinterland in transition - intro",
+          "url": null,
+          "collaborators": [],
+          "description": "Hinterland in transition is a master thesis project from 2022, completed in Borders & Territories graduation studio at TU Delft. My tutors/supervisors were Nishat Awan and Oscar Rommens. \n\n\nThe project looks at the biggest coal mine in Greece and analyses it from various perspectives. \n\nDuring my research, I've tried to understand the whole process of coal mining, the geological knowledge behind it, as well as the logistics, the consequences, the socio-economic image of the region what role mining plays in it, and many others. \n\nHere, I divided it into parts to make it a bit more digestible.",
+          "attachments": [],
+          "type": "project",
+          "title": "hinterland in transition - intro",
+          "company": null
+        },
+        {
+          "id": "8xqmIwfmqRvixINubYRe",
+          "year": "2021",
+          "heading": "linking key points",
+          "url": null,
+          "collaborators": [],
+          "description": "a brief exploration of the relationship between ground and figure, focusing on three historic observation towers in Italy",
+          "attachments": [],
+          "type": "project",
+          "title": "linking key points",
+          "company": ""
+        },
+        {
+          "id": "xYEb2Dehn7bEebXRtDWf",
+          "year": "2021",
+          "heading": "Using Rhino 3d + Grasshopper to generate a version of the Parc de la Villette",
+          "url": null,
+          "collaborators": [],
+          "description": "generating master plans with Grasshopper",
+          "attachments": [],
+          "type": "project",
+          "title": "Using Rhino 3d + Grasshopper to generate a version of the Parc de la Villette",
+          "company": null
+        }
+      ]
+    },
+    {
+      "name": "Work Experience",
+      "items": [
+        {
+          "id": "944gcjJTCYeYxArLEMGF",
+          "year": "2022 — Now",
+          "heading": "assistant architect at wendover studio",
+          "url": "http://wendoverstudio.com",
+          "collaborators": [],
+          "description": "currently working on a project of renovating a grade II listed hotel building into residential apartments in the centre of london",
+          "attachments": [],
+          "type": "workExperience",
+          "title": "assistant architect",
+          "company": "wendover studio",
+          "location": "rotterdam/london"
+        },
+        {
+          "id": "z17VOapT8wMpMB0gNewJ",
+          "year": "2019 — 2020",
+          "heading": "assistant architect at medusa group",
+          "url": "http://medusagroup.pl",
+          "collaborators": [],
+          "description": "mostly involved in a multi-branch concept of a high-rise office + hotel buildings",
+          "attachments": [],
+          "type": "workExperience",
+          "title": "assistant architect",
+          "company": "medusa group",
+          "location": "warsaw"
+        }
+      ]
+    },
+    {
+      "name": "Education",
+      "items": [
+        {
+          "id": "yYNUXBowDGoAajyWY1xY",
+          "year": "2020 — 2022",
+          "heading": "Master of Science at TU Delft",
+          "url": "http://Tudelft.nl",
+          "collaborators": [],
+          "description": "graduated cum laude in architecture from the borders & teritorries studio",
+          "attachments": [],
+          "type": "education",
+          "degree": "Master of Science",
+          "school": "TU Delft",
+          "location": "Delft"
+        }
+      ]
+    },
+    {
+      "name": "Contact",
+      "items": [
+        {
+          "id": "YUr1GCkzmDQtAZBqaCIJ",
+          "platform": "Instagram",
+          "handle": "michal_smagala",
+          "url": "https://instagram.com/michal_smagala"
+        },
+        {
+          "id": "g8196KWtuu1T3xItq83c",
+          "platform": "Email",
+          "handle": "smagala.michal@gmail.com",
+          "url": "mailto:smagala.michal@gmail.com"
+        }
+      ]
+    }
+  ]
+}
